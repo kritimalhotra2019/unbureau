@@ -1,0 +1,63 @@
+{
+  "snapshot": "2026-12-09",
+  "verified_rows_by_source": {
+    "SF-076": 51236,
+    "SF-077": 45828,
+    "SF-078": 42578,
+    "SF-079": 47080,
+    "SF-080": 7110,
+    "SF-081": 67954,
+    "SF-082": 15881
+  },
+  "total_rows": 277667,
+  "method": "Verify compressed-file SHA-256 values. Select one row per permit, preferring the primary address. Any published review or In-House issuance label qualifies for in-house analysis. OTC requires an issuance label. Check timestamp order before subtracting calendar dates.",
+  "filed_permits": 47481,
+  "identified_in_house": 2307,
+  "timed_in_house": 1912,
+  "median_filing_to_issue_in_house_days": 128.0,
+  "no_issue_date": 2462,
+  "no_issue_date_unconfirmed_route": 2067,
+  "filed_plancheck_or_approved_without_issue": 2033,
+  "unconfirmed_route_among_those_statuses": 1689,
+  "site_permits": {
+    "sources": [
+      "SF-076",
+      "SF-077",
+      "SF-078"
+    ],
+    "method": "Restrict to explicit Site flags. Compare both intervals within each permit with three ordered timestamps. Compute the total directly from filing to first construction document for each permit before taking the median.",
+    "site_flagged": 103,
+    "base_issued_with_valid_dates": 71,
+    "median_filing_to_issue_all_valid_days": 182,
+    "missing_base_issue": 32,
+    "base_issued_missing_first_document": 30,
+    "all_three_dates": 41,
+    "matched_median_filing_to_issue_days": 130,
+    "matched_median_issue_to_first_document_days": 191,
+    "matched_median_filing_to_first_document_days": 343,
+    "longer_after_issue": 28,
+    "equal_before_and_after": 0,
+    "longer_before_issue": 13,
+    "limit": "The matched subset favors projects that reached both milestones by the snapshot. The document date does not establish physical start or responsibility for elapsed days."
+  },
+  "comment_links": {
+    "sources": [
+      "SF-076",
+      "SF-077",
+      "SF-078",
+      "SF-079"
+    ],
+    "method": "Use base visits at stations present in the review extract, restricted to substantive outcomes. From each comment finish, time to the next visit at that station on a later arrival date than the original visit. Exclude ambiguous order and invalid or absent dates. For equal weighting, take each permit’s median across its valid links and then the median across permits.",
+    "eligible_comment_records": 9936,
+    "excluded": {
+      "ambiguous_or_missing_original_arrival": 110,
+      "invalid_interval": 122,
+      "no_next_arrival": 597
+    },
+    "usable_links": 9107,
+    "permits_with_usable_links": 1842,
+    "median_per_comment_days": 34,
+    "median_of_permit_medians_days": 33.0,
+    "limit": "A return to a station need not correspond to a particular drawing revision. Both estimates exclude permits without a usable link."
+  }
+}

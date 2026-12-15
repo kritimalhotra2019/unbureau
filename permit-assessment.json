@@ -1,0 +1,977 @@
+{
+  "title": "When can a San Francisco permit holder start work?",
+  "objective": "This assessment examines the service that San Francisco provides to people who apply for building permits. It identifies unnecessary steps and measures the time between recorded events. It proposes tests for applicant satisfaction, clear requirements and safe construction.",
+  "synthesis": "The City issued 24,804 of 45,015 permits on the filing date. For 1,912 in-house permits, the median was 128 days. The City needs the date applicants sent revised drawings to measure the time it took to forward them to reviewers.",
+  "findings": [
+    {
+      "title": "Time by type of work",
+      "observation": "The median time from filing to issuance was 194.5 days for new construction. It was 137 days for additions, alterations or repairs.",
+      "interpretation": "The calculation includes 46 of 84 new construction permits and 1,595 of 1,910 additions, alterations or repairs. Permits without valid dates can change the result.",
+      "next_step": "Compare the same type of work and the same review route. Report how many applications still have no issue date.",
+      "sources": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ]
+    },
+    {
+      "title": "Permits that took at least 90 days",
+      "observation": "Of the 3,580 permits that took at least 90 days, 2,178 covered over-the-counter alterations. Another 1,133 covered additions, alterations or repairs. Together, these 2 groups accounted for 92.5% of permits that took at least 90 days.",
+      "interpretation": "The 90-day threshold is a comparison chosen for the assessment. Elapsed time alone does not show avoidable delay.",
+      "next_step": "Check these cases for repeat requests, changes to the project and delays between offices.",
+      "sources": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ]
+    },
+    {
+      "title": "The median time from filing to in-house issuance was 128 days",
+      "observation": "Applicants filed 47,481 permits in 2024–25. Of these permits, 45,015 had usable filing and issuance dates. The City issued 24,804 of those permits on the filing date. Records showed evidence of over-the-counter processing for 24,800 of the 24,804. Of 2,307 in-house permits, 1,912 had usable dates. The median was 128 days from filing to issuance. The 90th percentile was about 335 days.",
+      "interpretation": "The permit route affects how long an owner can expect to wait. Same-day issuance still requires work. In-house permits differ in scope and complexity. The in-house calculation excludes 394 permits without an issue date and one with an issue timestamp before the filing timestamp.",
+      "next_step": "Publish separate time estimates for each route and project type. Report the median, the 90th percentile and the number of filings without a usable outcome.",
+      "sources": [
+        "SF-062",
+        "SF-063",
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ]
+    },
+    {
+      "title": "Time from filing to the first construction document for a Site Permit",
+      "observation": "The register flagged 103 in-house filings as Site Permits. Of these, 41 had dates for filing, base issuance and the first construction document. For these 41, the median time from filing to the first construction document was 343 days. In 28 cases, the interval after base issuance was longer than the interval before it. The applicant filed permit 202508143077 on 21 August 2025. The City issued the base permit on 10 November 2025, 81 days after filing. The first construction document followed 184 days later, on 13 May 2026.",
+      "interpretation": "The first issued addendum authorizes only the work it covers. For 30 issued Site Permits, the register has no date for the first construction document. For 32 other Site Permits, it has neither issuance date. The comparison favors projects that reached both milestones. These records do not show when construction started or how much time the design team needed.",
+      "next_step": "Identify the work that each release authorizes. Record when the team first submits each addendum. Record when the Department of Building Inspection (DBI) accepts it for review. Record when the permit holder receives the issued package.",
+      "sources": [
+        "SF-001",
+        "SF-063",
+        "SF-065",
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ]
+    },
+    {
+      "title": "The median time from comments to the same review station’s next receipt was 34 days",
+      "observation": "Of 9,936 eligible comment records, 9,107 had dates for comments and the next receipt at the same review station. For those 9,107 records, the median interval was 34 days. Calculating each permit’s median first gave a median of 33 days across 1,842 permits. Separately, 18,651 of 18,738 base rechecks had usable times. For those rechecks, the median time from receipt to finish was 3 days. For permit 202403117529, Fire recorded comments on 1 April 2024. It recorded the next receipt on 3 May and approval on 6 May.",
+      "interpretation": "Giving each permit equal weight changed the median by only one day. The 34-day interval can include delivery, redesign, waits for other comments and transfers between City offices. The rechecks cover a different set of events. Subtracting the 3-day median from the 34-day median cannot establish how much time a change would save.",
+      "next_step": "Track the same drawing version through comment delivery, applicant upload, City acceptance and reviewer receipt. Test direct transfers only when the intermediate office makes no decision.",
+      "sources": [
+        "SF-063",
+        "SF-064",
+        "SF-076",
+        "SF-077",
+        "SF-078",
+        "SF-079"
+      ]
+    },
+    {
+      "title": "Time between the first and last offices to finish the initial review",
+      "observation": "For 2,214 in-house permits, the median time from filing to the last recorded initial review finish was 39 days. For 1,863 of these permits, every first-round review had a finish date on or after filing. The median interval from the earliest to the latest finish was 21 days for those 1,863 permits. For permit 202402065298, Public Works approved its part on 11 September 2024. Building Inspection recorded comments on 8 October.",
+      "interpretation": "Separate decisions can protect different interests. The 27-day gap in this case does not show whether the offices asked the same question. It also does not show whether the applicant had to revise the drawings. If offices wait for the last review before releasing comments, the applicant could lose time on an early correction.",
+      "next_step": "Check whether the requests concern the same sheet, version and requirement. Let offices send urgent feedback immediately. Send conflicting instructions to one coordinator.",
+      "sources": [
+        "SF-013",
+        "SF-017",
+        "SF-019",
+        "SF-067",
+        "SF-078",
+        "SF-079"
+      ]
+    },
+    {
+      "title": "The register has 2,462 filings without an issue date",
+      "observation": "On 9 December 2026, the register had 2,462 filings without an issue date. Of these, 2,033 had the status filed, plancheck or approved. The median age of these 2,033 filings was 665 days. For 1,689 of them, the records did not confirm the route. The 2,462 filings also included 402 withdrawn filings and 24 cancelled filings.",
+      "interpretation": "The route check uses issuance labels as one source. This makes it least reliable for filings without an issue date. The time since filing continues to increase after withdrawal. These records cannot show how many files a department still has to process or whether it needs more staff.",
+      "next_step": "Ask the Permit Center to check each status against the last action and any hold. Include who must act next and which route the Permit Center recorded at intake. Check a sample of unresolved and closed files before assigning more reviewers.",
+      "sources": [
+        "SF-008",
+        "SF-009",
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "SF-076",
+      "finding": "The building register contains 51,236 address rows for 47,481 permits filed in 2024–25. Of these permits, 45,015 had valid filing-to-issue intervals. The City issued 24,804 of those permits on the filing date.",
+      "limits": "Count each permit once. Use the primary address when available. The register has 2,462 permits without issue dates and four with reversed timestamps. The register does not record how long applicants spent preparing to apply."
+    },
+    {
+      "id": "SF-077",
+      "finding": "Of 45,828 issuance records with filing dates in 2024–25, 613 concern numbered addenda. Of 2,529 in-house issuance records, 2,528 had valid intervals. The median time from filing to issuance for these 2,528 records was 133 days.",
+      "limits": "Each addendum has its own filing date. The 133-day median counts issuance records. The 128-day median counts distinct in-house filings in the building register."
+    },
+    {
+      "id": "SF-078",
+      "finding": "The plan review extract contains 42,578 reviews for 2,963 permit numbers. Of 14,842 first reviews, 13,809 had usable start and finish times. The median duration of these 13,809 reviews was 18 days.",
+      "limits": "The extract includes records that meet the filing date or permit-number prefix criteria. It includes addenda and permits outside the filing cohort in the building register. One office’s review finish date can differ from the last review finish date for the permit."
+    },
+    {
+      "id": "SF-079",
+      "finding": "The routing extract contains 47,080 visits for all 2,307 identified in-house permits. Of 44,399 base visits, 43,027 had usable arrival and finish times. For these visits, the median time from arrival to finish was 5 days.",
+      "limits": "The query covered only these permits. Offices can review a file at the same time. An office can review a file more than once. An arrival record does not identify who uploaded the plans or which version the office received."
+    },
+    {
+      "id": "SF-080",
+      "finding": "The extract covers 7,110 submissions. Of these, 6,957 completeness checks had usable dates. For these checks, the median time from the start of the check to the recorded result or letter was 13 days.",
+      "limits": "The full series includes incomplete and rejected submissions. The records have no verified link to individual building permits. The calculation excludes 72 checks without end times. It also excludes 81 checks with an end time before the start time on the same date."
+    },
+    {
+      "id": "SF-081",
+      "finding": "Planning recorded 67,954 stages for 45,506 project IDs. Of 16,235 stages from acceptance to approval, 14,980 had usable dates. For these stages, the median time from acceptance to approval was 193 days.",
+      "limits": "A project can appear at several stages over multiple years. The project IDs have no verified link to the filing cohort. Adding the 193-day median to DBI’s median would combine results from different groups."
+    },
+    {
+      "id": "SF-082",
+      "finding": "PermitSF recorded 15,881 submissions from 10 February through 9 December 2026. Of 5,276 building permit records, 4,561 had issue dates. For these records, the median time from submission to issuance was 2 days.",
+      "limits": "This later platform includes trades and special events. Its building category includes 2,393 door, siding or window jobs and 2,168 reroofing jobs. This mix of work cannot show whether in-house permit performance changed."
+    }
+  ],
+  "phases": [
+    {
+      "id": "route",
+      "insight": "For a Full Permit, the applicant submits detailed construction plans with the application. For a Site Permit, the applicant first submits preliminary architectural plans. After the City issues the Site Permit, the applicant submits the detailed construction plans in packages called addenda. The permit register does not record when the applicant starts or finishes this choice."
+    },
+    {
+      "id": "clearances",
+      "insight": "The project location and the proposed work determine which approvals the applicant needs. Some projects need water, health or street-use approval before plan review. A later referral to another office does not give that approval. Record each approval and its conditions once."
+    },
+    {
+      "id": "plans",
+      "insight": "The applicant prepares the drawings and calculations, then sends the files to the City. A missing structural calculation requires design work. A failed upload requires a file transfer. The records lack the dates needed to measure either task."
+    },
+    {
+      "id": "intake",
+      "insight": "The City recorded both the first Permit Center receipt and formal filing for 1,939 of 2,307 in-house permits. The median time between these events was 20 days. A separate dataset shows a median of 13 days for completeness checks. The two measures cover different cases and events. They cannot show how long applicants waited to pay a fee."
+    },
+    {
+      "id": "review",
+      "insight": "The City records when a review office finishes a review. The records do not show when the applicant receives instructions they can act on. To investigate a repeat review, match the instructions and the review to the same drawing version."
+    },
+    {
+      "id": "issue",
+      "insight": "For 1,910 in-house permits, the median time from the last recorded technical review to permit issuance was 13 days. The City needs the dates of declarations, approvals and payments to identify what happened during this period."
+    },
+    {
+      "id": "closure",
+      "insight": "Of 1,913 in-house permits with an issue date, 870 also had a usable completion date. The median time from issuance to recorded completion was 183 days. This period includes construction and inspections. The records had no usable completion date for the other 1,043 permits."
+    }
+  ],
+  "touchpoints": [
+    {
+      "id": "J01",
+      "assessment": "Before you request plans, check the work description to see if a separate permit process applies. Over-the-counter review may apply if each department can review the application in less than one hour. This rule does not guarantee a decision within one hour."
+    },
+    {
+      "id": "J02",
+      "assessment": "Tell the applicant which details they can submit with an addendum. Explain that they must submit the application again if they change routes. A blank Site Permit field does not show whether the applicant chose a Full Permit."
+    },
+    {
+      "id": "J03",
+      "assessment": "Check which Planning program applies before you request additional documents. Keep the Planning project ID so you can verify a later match to the building permit application."
+    },
+    {
+      "id": "J04",
+      "assessment": "Track the Planning decision, any required notice or appeal period, and delivery of the letter separately. The 193-day median measures only the time from acceptance to approval in Planning’s records."
+    },
+    {
+      "id": "J05",
+      "assessment": "Check whether Planning or the Office of Community Investment and Infrastructure has authority over the site. Check whether an exception applies. Before you reuse a valid letter, check which work it covers."
+    },
+    {
+      "id": "J06",
+      "assessment": "Check the threshold for a water budget. Check the threshold for water reuse separately. A later utility review does not show when the applicant submitted either application or when the utility accepted it."
+    },
+    {
+      "id": "J07",
+      "assessment": "Record whether the office accepted the stormwater plan for intake or approved the plan. Site Permit and Full Permit applications require different stages of the stormwater review."
+    },
+    {
+      "id": "J08",
+      "assessment": "A fire-flow study and current hydrant data provide different information. Record whether the Fire Department needed a field test before you attribute a late response to a wait for review."
+    },
+    {
+      "id": "J09",
+      "assessment": "Keep the waste-tracking ID with the permit through issuance. Registration shows when tracking began. Use a separate record to check compliance during construction."
+    },
+    {
+      "id": "J10",
+      "assessment": "Link the separate street or sidewalk permit to the project. A Public Works decision on the building plans does not show whether anyone has permission to occupy the street."
+    },
+    {
+      "id": "J11",
+      "assessment": "Check the parcel, the proposed use and the expected soil disturbance before you request health documents. Record any conditions that require mitigation separately from a later plan review."
+    },
+    {
+      "id": "J12",
+      "assessment": "Confirm the net increase in housing units and any applicable exemptions with the Controller. A referral alone does not show whether the Controller received the bond or whether a hold ended."
+    },
+    {
+      "id": "J13",
+      "assessment": "Keep separate records for the demolition survey, any necessary remediation and the air district job number. The permit issue date does not show when the project met each requirement."
+    },
+    {
+      "id": "J14",
+      "assessment": "If enhanced review applies, keep the pre-authorization and the inspection decision. A list entry alone does not show whether the plans contain a discrepancy."
+    },
+    {
+      "id": "J15",
+      "assessment": "Resolve an invalid address before you create another application. One permit can have several address records. Use the permit number to count each permit once."
+    },
+    {
+      "id": "J16",
+      "assessment": "Select the forms that apply to the proposed work. Verify the owner’s signed authorization. If the office returns the application, record whether it found an incorrect form or a missing signature."
+    },
+    {
+      "id": "J17",
+      "assessment": "When the applicant uploads the detailed Full Permit package, check the documents for each discipline. To measure design effort before City review, ask the designers for their preparation dates."
+    },
+    {
+      "id": "J18",
+      "assessment": "Identify the safety and design questions that the preliminary drawings must answer. For each remaining construction detail, identify the addendum that will cover it."
+    },
+    {
+      "id": "J19",
+      "assessment": "Record the discipline and version for each required report. Reviewers can then distinguish a missing calculation from a request to revise a calculation the applicant already supplied."
+    },
+    {
+      "id": "J20",
+      "assessment": "Ask about the proposed work to determine which utility, tree and health forms to request. Request only the forms that apply. Applicants with a tree-planting exemption may still need to submit a disclosure."
+    },
+    {
+      "id": "J21",
+      "assessment": "Check the PDF before submission. Identify any page that fails the check. Keep the signature and stamp requirements. Offer help that applicants can use outside the review software."
+    },
+    {
+      "id": "J22",
+      "assessment": "Record the upload acknowledgment and the notice with the application number separately. The median was 20 days from the first Permit Center receipt to filing. Neither email appears in these records."
+    },
+    {
+      "id": "J23",
+      "assessment": "Ask Inspection Services to record its decision. It may authorize processing, require corrective work or do both. A referral does not show whether Inspection Services cleared a violation."
+    },
+    {
+      "id": "J24",
+      "assessment": "Send a dated decision that lists each missing item. In a separate measure, completeness checks took a median of 13 days. The submissions had several possible outcomes, including rejection."
+    },
+    {
+      "id": "J25",
+      "assessment": "Link each letter about an incomplete application to the applicant’s next upload. Keep supervisor help available in the third round. The decision date alone does not show how long the applicant took to make corrections."
+    },
+    {
+      "id": "J26",
+      "assessment": "Record the verified request for the filing fee. Separately record when the payment posted. The formal filing date does not show when payment started a review period that depended on payment."
+    },
+    {
+      "id": "J27",
+      "assessment": "Record the reason for each referral. Keep a way for offices to request a specialist review. When several offices record receipt on the same day, the dates alone cannot establish the order of transfers. They also cannot establish whether the offices worked on the plans at the same time."
+    },
+    {
+      "id": "J28",
+      "assessment": "For 2,214 permits, the last recorded initial review ended a median of 39 days after filing. Keep each office’s decision. Record when the applicant received each decision."
+    },
+    {
+      "id": "J29",
+      "assessment": "Link each response to the drawing sheet and its version. The same review office next received the plans a median of 34 days after comments. This period can include redesign and transfers. Keep supervisor help available after three rounds."
+    },
+    {
+      "id": "J30",
+      "assessment": "Check whether the work requires a separate state safety permit. Completion of a City review does not show whether Cal/OSHA issued a permit."
+    },
+    {
+      "id": "J31",
+      "assessment": "After review, list any outstanding declaration, clearance or charge. The median time from the last recorded substantive review to issuance was 13 days. This measure does not identify the cause of delay in an individual case."
+    },
+    {
+      "id": "J32",
+      "assessment": "Confirm delivery of the Full Permit Job Card. Identify any separate trade permissions. The issue date does not show whether the contractor received the card or the separate permissions."
+    },
+    {
+      "id": "J33",
+      "assessment": "Label the approved Site Permit drawings so the applicant knows which drawings to use for later addenda. For 71 of 103 Site Permit filings, the median time from filing to base issuance was 182 days. This period ends before the City authorizes detailed work."
+    },
+    {
+      "id": "J34",
+      "assessment": "Confirm which schedule requirement applies to the project, especially if it has only one addendum. The published instructions cover different cases. Keep the Department of Building Inspection’s decision and any amendments."
+    },
+    {
+      "id": "J35",
+      "assessment": "Include the approved drawings, project ID and schedule in each package. Identify the revised sheets and new engineering details for the next technical decision."
+    },
+    {
+      "id": "J36",
+      "assessment": "For Site Permit work subject to stormwater review, confirm that the utility accepted the final stormwater plan for intake. Do this before accepting the architectural addenda. Record later conditional approval and final approval as separate decisions."
+    },
+    {
+      "id": "J37",
+      "assessment": "Include the addendum number and drawing version each time plans go back for review or revision. One station record for a numbered addendum can show the duration of one review. It does not show the progress of the whole package."
+    },
+    {
+      "id": "J38",
+      "assessment": "Authorize only the work that the issued addendum covers. For 41 cases, the median time from Site Permit issuance to the first construction document was 191 days. The records do not show when construction began."
+    },
+    {
+      "id": "J39",
+      "assessment": "Link the proposed revision to the original permit. Before you use the altered-Site process, check whether the Department of Building Inspection already issued an addendum to the original permit."
+    },
+    {
+      "id": "J40",
+      "assessment": "Identify the permit type and the applicable rule before you show an expiration date. Keep the extension requests and decisions so reviewers can determine which dates applied to past cases."
+    },
+    {
+      "id": "J41",
+      "assessment": "Record each inspection request, offer, visit and result separately. The median time from issuance to recorded completion was 183 days. This period includes construction. It does not show how long applicants waited for inspection."
+    },
+    {
+      "id": "J42",
+      "assessment": "Track the stormwater certificate, the closure of the inspection and the recorded maintenance agreement. A general completion record does not show whether the project met each requirement."
+    },
+    {
+      "id": "J43",
+      "assessment": "Before completion, tell eligible owners about the guide’s claim deadline of 30 days after completion. The guide gives no estimate of how long the Assessor will take to decide the claim."
+    }
+  ],
+  "reforms": [
+    {
+      "title": "Track each revised drawing",
+      "proposal": "Start with one office that reviews many applications. Record the permit number, addendum and drawing version at each of four events. These events are the comment, applicant upload, intake check and receipt by the reviewer. If the intake office only forwards the documents, send the unchanged documents directly to the review office.",
+      "test": "Introduce the change in stages. Compare similar applications. Measure the time from upload to receipt. Count incorrect transfers and repeat uploads. Record staff time per file and files that never reach the reviewer.",
+      "safeguard": "Keep the required intake and technical checks. Send a change in scope to a reviewer. Stop automatic transfers if a file misses a required review."
+    },
+    {
+      "title": "Show the next action for each permit",
+      "proposal": "The Permit Center can show the next action and who must take it. Show the date of the last action and the reason for each hold. For a Site Permit, list each issued addendum and the work it authorizes.",
+      "test": "Compare the display with issued, unissued and withdrawn permit records. Count incorrect authorizations, unresolved holds and status inquiries. Record the time staff spend updating each record.",
+      "safeguard": "Use the signed permit and the issued drawings to identify authorized work. If the records disagree, show that the status needs confirmation. Give applicants the same information by phone and at the counter."
+    },
+    {
+      "title": "Resolve conflicting comments on a drawing",
+      "proposal": "Assign a coordinator when two offices raise the same issue on the same drawing. Each office can send its findings to the applicant. If the issue remains open after three rounds, follow the existing escalation procedure.",
+      "test": "Compare projects with similar work, permit routes and numbers of specialist reviews. Count repeat requests for unchanged drawings and review rounds needed to resolve them. Record the hours the coordinator spends. Check waiting times for projects outside the pilot.",
+      "safeguard": "Each specialist keeps approval authority. Send safety concerns to the applicant immediately. Give staff only the number of cases they can handle. Check whether other applicants wait longer."
+    },
+    {
+      "title": "Use a valid document already on file",
+      "proposal": "Let the applicant identify a document the City already holds. Show the issuing office, project scope, document version and approval conditions. Ask for a replacement only after the reviewer records what changed or what is missing.",
+      "test": "Check Full Permit applications and Site Permit addenda. Count repeat requests, incorrect uses of existing documents and missed design changes. Measure how long staff take to find each document. Check the results for applicants who use assisted intake.",
+      "safeguard": "The responsible reviewer must confirm that the document is valid. Restrict access and keep the original record. Request new evidence for changes in scope, expired approvals or new technical questions."
+    }
+  ],
+  "verification": "The UnBureau AI Agent checked the SHA-256 hash and row count of each of the 7 data files. It checked the order of the recorded dates and times, then recalculated the main intervals in calendar days. The files cover applications filed in 2024 and 2025 and contain 277,667 records as of 9 December 2026. A permit can have separate records for each address, review decision and visit to a review office. The agent compared the records with the City’s permit procedures and the documents in the source register. Current guidance can differ from the rules that applied on the filing date. The permit register lists 43 steps in 7 phases. Each entry identifies the requirements, sources and missing dates. The records provide timing information for 13 steps. For 1 step, the dates run from formal filing to the last recorded finish of an initial review. For 8 steps, the dates cover a longer period than the step itself. For example, one interval runs from Site Permit issuance to the first construction document. For 4 steps, separate datasets give times for Planning reviews and completeness checks. The available identifiers do not link these records to individual permits. For 30 steps, the records do not provide a matching start date and end date. The agent compared the time before and after issuance for the same Site Permits. It also gave each permit equal weight when it calculated the time from comments to receipt of revised plans. Some intervals overlap. Adding them would count some days twice. The assessment includes no interviews with applicants or staff, staff time records or controlled trials. The records alone cannot establish the causes of delays or the savings from a proposed change. The City would need to test each proposal.",
+  "provenance": "The assessment uses public San Francisco data extracts, the documented permit process, the source register and the review of gaps in timing data. The evidence snapshot dates to 9 December 2026. The filing cohort includes applications filed in 2024–25. Current guidance may differ from the rules that applied when an applicant filed. The assessment includes two additional calculations. One compares intervals for Site Permits with matching records. The other gives each permit equal weight in the analysis of comments. The proposed changes still need testing.",
+  "service": "San Francisco’s Department of Building Inspection (DBI) reviews applications to construct, alter, repair or demolish buildings. It issues permits for the work it approves.",
+  "why_it_matters": "Owners need to know when they can schedule contractors. Applicants need clear instructions and a way to resolve problems. The City also needs to check that construction meets safety standards.",
+  "data_collection_priorities": [
+    {
+      "step": "29",
+      "name": "Revised plans",
+      "office": "DBI and the office that reviewed the plans",
+      "gap": "The median interval from comments to the next receipt of the plans was 34 days. The records do not give the date the applicant sent the revisions.",
+      "records_to_collect": "Record when the applicant uploads each revision, when DBI accepts it and when the review office receives it. Use the same permit number and drawing version for each event.",
+      "purpose": "Separate time to revise the plans from time to send them to the reviewer. Check whether an office requested the same file twice."
+    },
+    {
+      "step": "24",
+      "name": "Application checks",
+      "office": "Permit Center and DBI",
+      "gap": "The completeness records do not identify the corresponding building permit. The assessment cannot assign those checks to the same applicant’s later reviews.",
+      "records_to_collect": "Keep the intake ID and link it to the permit number. Record the first submission, each request for more information and the date staff accept the application.",
+      "purpose": "Count repeat requests and identify the missing documents that delay formal filing."
+    },
+    {
+      "step": "26",
+      "name": "Payment of the filing fee",
+      "office": "DBI cashier and payment services",
+      "gap": "The filing date does not show when the City requested the fee or received payment.",
+      "records_to_collect": "Record the invoice date, the date the applicant pays and the date the City posts the payment. Identify unpaid invoices and fee waivers.",
+      "purpose": "Check whether a payment delay prevented review from starting."
+    },
+    {
+      "step": "08",
+      "name": "Fire flow and hydrant data",
+      "office": "Fire Department and Public Utilities Commission",
+      "gap": "The permit records do not show how long applicants wait for water supply information.",
+      "records_to_collect": "Record the date the office receives a complete request, the test date and the date it sends the results. Link the request to the project.",
+      "purpose": "Check whether applicants must request another test while current results are available."
+    },
+    {
+      "step": "32",
+      "name": "Delivery of the Job Card",
+      "office": "DBI Central Permit Bureau and Permit Center",
+      "gap": "The permit issue date does not show when the applicant received the Job Card for a Full Permit.",
+      "records_to_collect": "Record when staff create the Job Card, notify the applicant and deliver the card. Record the collection date if the applicant collects it.",
+      "purpose": "Measure the interval between permit issuance and receipt of the Job Card."
+    },
+    {
+      "step": "38",
+      "name": "Construction plans for a Site Permit",
+      "office": "DBI Permit Services and permit holders",
+      "gap": "For 41 Site Permits, the City recorded a median of 191 days from base permit issuance to the first construction document. The issue date does not show when the contractor received the plans or started work.",
+      "records_to_collect": "Record when the City issues each set of plans and when the contractor confirms receipt. Ask contractors for the date work started on that part of the project.",
+      "purpose": "Separate the time to issue the plans from the time to deliver them and start work."
+    },
+    {
+      "step": "39",
+      "name": "Changes to an issued permit",
+      "office": "DBI Permit Services",
+      "gap": "The public data do not consistently link a request for a change to the original permit.",
+      "records_to_collect": "Link each revision to its original permit. Record the request date, the decision date and the outcome. Record issuance separately.",
+      "purpose": "Measure how long changes take. Check whether staff ask for documents that the City already holds."
+    }
+  ],
+  "median_by_request": {
+    "New construction": {
+      "All routes": {
+        "filed": 84,
+        "timed": 46,
+        "median": 194.5,
+        "p90": 358.0,
+        "issued_same_day": 0,
+        "days_90_plus": 43,
+        "days_180_plus": 26
+      },
+      "In-house": {
+        "filed": 81,
+        "timed": 46,
+        "median": 194.5,
+        "p90": 358.0,
+        "issued_same_day": 0,
+        "days_90_plus": 43,
+        "days_180_plus": 26
+      },
+      "Over the counter": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 3,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Additions, alterations or repairs": {
+      "All routes": {
+        "filed": 1910,
+        "timed": 1595,
+        "median": 137,
+        "p90": 347.2,
+        "issued_same_day": 2,
+        "days_90_plus": 1133,
+        "days_180_plus": 589
+      },
+      "In-house": {
+        "filed": 1884,
+        "timed": 1595,
+        "median": 137,
+        "p90": 347.2,
+        "issued_same_day": 2,
+        "days_90_plus": 1133,
+        "days_180_plus": 589
+      },
+      "Over the counter": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 26,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Over-the-counter alterations": {
+      "All routes": {
+        "filed": 43816,
+        "timed": 41934,
+        "median": 0.0,
+        "p90": 43.0,
+        "issued_same_day": 24523,
+        "days_90_plus": 2178,
+        "days_180_plus": 917
+      },
+      "In-house": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Over the counter": {
+        "filed": 41937,
+        "timed": 41934,
+        "median": 0.0,
+        "p90": 43.0,
+        "issued_same_day": 24523,
+        "days_90_plus": 2178,
+        "days_180_plus": 917
+      },
+      "Route unknown": {
+        "filed": 1879,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Signs": {
+      "All routes": {
+        "filed": 1323,
+        "timed": 1169,
+        "median": 12,
+        "p90": 105.0,
+        "issued_same_day": 277,
+        "days_90_plus": 140,
+        "days_180_plus": 74
+      },
+      "In-house": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Over the counter": {
+        "filed": 1169,
+        "timed": 1169,
+        "median": 12,
+        "p90": 105.0,
+        "issued_same_day": 277,
+        "days_90_plus": 140,
+        "days_180_plus": 74
+      },
+      "Route unknown": {
+        "filed": 154,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Demolition": {
+      "All routes": {
+        "filed": 55,
+        "timed": 44,
+        "median": 128.0,
+        "p90": 313.2,
+        "issued_same_day": 2,
+        "days_90_plus": 26,
+        "days_180_plus": 17
+      },
+      "In-house": {
+        "filed": 50,
+        "timed": 44,
+        "median": 128.0,
+        "p90": 313.2,
+        "issued_same_day": 2,
+        "days_90_plus": 26,
+        "days_180_plus": 17
+      },
+      "Over the counter": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 5,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Grading or excavation": {
+      "All routes": {
+        "filed": 6,
+        "timed": 4,
+        "median": 82.0,
+        "p90": 210.4,
+        "issued_same_day": 0,
+        "days_90_plus": 2,
+        "days_180_plus": 1
+      },
+      "In-house": {
+        "filed": 6,
+        "timed": 4,
+        "median": 82.0,
+        "p90": 210.4,
+        "issued_same_day": 0,
+        "days_90_plus": 2,
+        "days_180_plus": 1
+      },
+      "Over the counter": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Type 9 · no description": {
+      "All routes": {
+        "filed": 287,
+        "timed": 223,
+        "median": 47,
+        "p90": 160.8,
+        "issued_same_day": 0,
+        "days_90_plus": 58,
+        "days_180_plus": 18
+      },
+      "In-house": {
+        "filed": 286,
+        "timed": 223,
+        "median": 47,
+        "p90": 160.8,
+        "issued_same_day": 0,
+        "days_90_plus": 58,
+        "days_180_plus": 18
+      },
+      "Over the counter": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 1,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Residential": {
+      "All routes": {
+        "filed": 35844,
+        "timed": 34353,
+        "median": 0,
+        "p90": 52.0,
+        "issued_same_day": 21313,
+        "days_90_plus": 2366,
+        "days_180_plus": 1151
+      },
+      "In-house": {
+        "filed": 1571,
+        "timed": 1301,
+        "median": 142,
+        "p90": 353.0,
+        "issued_same_day": 3,
+        "days_90_plus": 942,
+        "days_180_plus": 503
+      },
+      "Over the counter": {
+        "filed": 33055,
+        "timed": 33052,
+        "median": 0.0,
+        "p90": 32.0,
+        "issued_same_day": 21310,
+        "days_90_plus": 1424,
+        "days_180_plus": 648
+      },
+      "Route unknown": {
+        "filed": 1218,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Commercial (selected uses)": {
+      "All routes": {
+        "filed": 9111,
+        "timed": 8446,
+        "median": 6.0,
+        "p90": 90.0,
+        "issued_same_day": 2808,
+        "days_90_plus": 852,
+        "days_180_plus": 332
+      },
+      "In-house": {
+        "filed": 357,
+        "timed": 303,
+        "median": 97,
+        "p90": 275.4,
+        "issued_same_day": 0,
+        "days_90_plus": 162,
+        "days_180_plus": 63
+      },
+      "Over the counter": {
+        "filed": 8143,
+        "timed": 8143,
+        "median": 5,
+        "p90": 79.0,
+        "issued_same_day": 2808,
+        "days_90_plus": 690,
+        "days_180_plus": 269
+      },
+      "Route unknown": {
+        "filed": 611,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Other recorded uses": {
+      "All routes": {
+        "filed": 2061,
+        "timed": 1845,
+        "median": 10,
+        "p90": 154.0,
+        "issued_same_day": 582,
+        "days_90_plus": 314,
+        "days_180_plus": 143
+      },
+      "In-house": {
+        "filed": 236,
+        "timed": 196,
+        "median": 148.0,
+        "p90": 325.5,
+        "issued_same_day": 1,
+        "days_90_plus": 124,
+        "days_180_plus": 73
+      },
+      "Over the counter": {
+        "filed": 1649,
+        "timed": 1649,
+        "median": 6,
+        "p90": 100.0,
+        "issued_same_day": 581,
+        "days_90_plus": 190,
+        "days_180_plus": 70
+      },
+      "Route unknown": {
+        "filed": 176,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Use unknown": {
+      "All routes": {
+        "filed": 465,
+        "timed": 371,
+        "median": 11,
+        "p90": 107.0,
+        "issued_same_day": 101,
+        "days_90_plus": 48,
+        "days_180_plus": 16
+      },
+      "In-house": {
+        "filed": 143,
+        "timed": 112,
+        "median": 59.5,
+        "p90": 180.0,
+        "issued_same_day": 0,
+        "days_90_plus": 34,
+        "days_180_plus": 12
+      },
+      "Over the counter": {
+        "filed": 259,
+        "timed": 259,
+        "median": 2,
+        "p90": 50.8,
+        "issued_same_day": 101,
+        "days_90_plus": 14,
+        "days_180_plus": 4
+      },
+      "Route unknown": {
+        "filed": 63,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Fire Department review only": {
+      "All routes": {
+        "filed": 6416,
+        "timed": 6185,
+        "median": 0,
+        "p90": 42.0,
+        "issued_same_day": 3408,
+        "days_90_plus": 369,
+        "days_180_plus": 173
+      },
+      "In-house": {
+        "filed": 417,
+        "timed": 371,
+        "median": 69,
+        "p90": 311.0,
+        "issued_same_day": 1,
+        "days_90_plus": 157,
+        "days_180_plus": 71
+      },
+      "Over the counter": {
+        "filed": 5814,
+        "timed": 5814,
+        "median": 0.0,
+        "p90": 20.0,
+        "issued_same_day": 3407,
+        "days_90_plus": 212,
+        "days_180_plus": 102
+      },
+      "Route unknown": {
+        "filed": 185,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Roof replacement": {
+      "All routes": {
+        "filed": 8002,
+        "timed": 7957,
+        "median": 0,
+        "p90": 0.0,
+        "issued_same_day": 7317,
+        "days_90_plus": 5,
+        "days_180_plus": 0
+      },
+      "In-house": {
+        "filed": 0,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Over the counter": {
+        "filed": 7957,
+        "timed": 7957,
+        "median": 0,
+        "p90": 0.0,
+        "issued_same_day": 7317,
+        "days_90_plus": 5,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 45,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    },
+    "Accessory dwelling unit": {
+      "All routes": {
+        "filed": 214,
+        "timed": 167,
+        "median": 202,
+        "p90": 393.4,
+        "issued_same_day": 1,
+        "days_90_plus": 140,
+        "days_180_plus": 94
+      },
+      "In-house": {
+        "filed": 204,
+        "timed": 160,
+        "median": 206.5,
+        "p90": 394.6,
+        "issued_same_day": 0,
+        "days_90_plus": 140,
+        "days_180_plus": 94
+      },
+      "Over the counter": {
+        "filed": 7,
+        "timed": 7,
+        "median": 5,
+        "p90": 37.0,
+        "issued_same_day": 1,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      },
+      "Route unknown": {
+        "filed": 3,
+        "timed": 0,
+        "median": null,
+        "p90": null,
+        "issued_same_day": 0,
+        "days_90_plus": 0,
+        "days_180_plus": 0
+      }
+    }
+  },
+  "agent_description": "UnBureau is an Institutional Intelligence AI agent that helps governments identify and reduce unnecessary bureaucratic steps in public services. It maps the customer journey and lists the documents needed at each step. It analyses service data to measure how long each step takes and find repeat requests. It reviews laws, regulations and operating procedures to check why each step is required. It recommends changes using the data and feedback from citizens, businesses and staff. It measures the effects on processing time, customer satisfaction and public outcomes.",
+  "evaluation": {
+    "evidence_limit": "The permit records show elapsed time. They do not establish whether applicants were satisfied or whether the completed work met safety standards.",
+    "proposed_measures": {
+      "Applicant satisfaction": "The Permit Center could ask applicants to rate the service from 1 to 5. Report the share who give a 4 or 5 and the survey response rate. Include applicants who withdraw.",
+      "Clear requirements": "Ask applicants which documents they must submit next. Compare their answers with the instructions for their case. Count repeat requests for documents the City already holds.",
+      "Safe construction": "DBI could compare inspection results with the work that each permit authorizes. Report the share of inspected projects with unresolved safety violations at final inspection."
+    },
+    "comparison": "Compare similar projects before and after each change. Report results by permit type and review route. Check whether applicants who need help to apply receive the same level of service."
+  },
+  "agent_capabilities": [
+    "Maps the customer journey and lists the documents needed at each step.",
+    "Analyses service data to measure how long each step takes and find repeat requests.",
+    "Reviews laws, regulations and operating procedures to check why each step is required.",
+    "Recommends changes using the data and feedback from citizens, businesses and staff.",
+    "Measures the effects on processing time, customer satisfaction and public outcomes."
+  ]
+}

@@ -1,0 +1,2726 @@
+{
+  "schema_version": "1.0",
+  "analysis_id": "sf-permit-population/1.0.0",
+  "jurisdiction": "City and County of San Francisco, California, USA",
+  "source_hashes": {
+    "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+    "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+    "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+    "SF-079": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a",
+    "SF-080": "e0ff8640214e9dbf2dacbb4029ddbc0422c419662eb008654c60bf2668ad8e4c",
+    "SF-081": "b39899b8fad5ae43e3d1f8d3478f4cb4c06419f76b7aa44fb09d9680bb5c1087",
+    "SF-082": "aeac4c4cf9c2ad9e645c85e4cb3ea8b22ca22f1663d400f0dd97d539085bead5"
+  },
+  "calculation_file_sha256": "2a61c2880f44da70e9c6404ecd7eba0772558fd70f17c7f9c81e28531c8237b7",
+  "calculation_hashes": {
+    "sf_population.py": "2a61c2880f44da70e9c6404ecd7eba0772558fd70f17c7f9c81e28531c8237b7",
+    "sf_population_graph.py": "145ac84e55382afe951956c9d7991885b263544fcce5ccb91bff5a2ee4c5aef2",
+    "service_timings.py": "77f11fc3be8fe5a904c73eb5a3bbbb834b4a4a32c74d921f494eee3a2f17afeb"
+  },
+  "interval_bindings": {
+    "core-filed-to-issued": "all-in-house-filed-to-issued",
+    "core-permit-centre-arrival-to-filed": "all-in-house-permit-centre-arrival-to-filed",
+    "core-permit-centre-span": "all-in-house-permit-centre-span",
+    "core-filed-to-first-response": "all-in-house-filed-to-first-response",
+    "core-filed-to-last-initial-response": "all-in-house-filed-to-last-initial-response",
+    "earliest-to-latest-first-review-same-permit": "all-in-house-earliest-to-latest-first-review-same-permit",
+    "core-comments-to-next-arrival": "all-in-house-comments-to-next-arrival",
+    "core-recheck-arrival-to-finish": "all-in-house-recheck-arrival-to-finish",
+    "core-last-review-to-issued": "all-in-house-last-review-to-issued",
+    "core-issued-to-recorded-completion": "all-in-house-issued-to-recorded-completion",
+    "core-site-flagged-filed-to-issued": "all-in-house-site-flagged-filed-to-issued",
+    "site-base-issued-to-first-construction-document": "all-in-house-site-base-issued-to-first-construction-document"
+  },
+  "population": {
+    "snapshot_date": "2026-12-09",
+    "rows": 277667,
+    "permits": {
+      "label": "All filed permits",
+      "n": 47481,
+      "no_issue_date": 2462,
+      "filed_to_issue": {
+        "name": "Filing to recorded issuance",
+        "start_event": "filed_date",
+        "end_event": "issued_date",
+        "unit": "permit numbers",
+        "duration_unit": "calendar days",
+        "denominator_n": 47481,
+        "valid_n": 45015,
+        "excluded_n": 2466,
+        "exclusions": {
+          "missing_end": 2462,
+          "negative_recorded_interval": 4
+        },
+        "same_day_n": 24804,
+        "distribution": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 13.0,
+          "p90": 67.0,
+          "max": 997.0
+        }
+      },
+      "unissued_age": {
+        "name": "Age since filing for permits without a recorded issue date",
+        "start_event": "filed_date",
+        "end_event": "snapshot_date",
+        "unit": "permit numbers without an issue date",
+        "duration_unit": "calendar days",
+        "denominator_n": 2462,
+        "valid_n": 2462,
+        "excluded_n": 0,
+        "exclusions": {},
+        "same_day_n": 0,
+        "distribution": {
+          "min": 343.0,
+          "p25": 492.0,
+          "median": 682.5,
+          "p75": 889.0,
+          "p90": 999.9000000000001,
+          "max": 1072.0
+        }
+      },
+      "rows": 51236,
+      "unique": 47481,
+      "multi_address_permit_numbers": 3243,
+      "duplicate_address_conflicts": {},
+      "active_statuses_without_issue": {
+        "label": "Filed, plancheck or approved, with no recorded issuance",
+        "n": 2033,
+        "no_issue_date": 2033,
+        "filed_to_issue": {
+          "name": "Filing to recorded issuance",
+          "start_event": "filed_date",
+          "end_event": "issued_date",
+          "unit": "permit numbers",
+          "duration_unit": "calendar days",
+          "denominator_n": 2033,
+          "valid_n": 0,
+          "excluded_n": 2033,
+          "exclusions": {
+            "missing_end": 2033
+          },
+          "same_day_n": 0,
+          "distribution": {
+            "min": null,
+            "p25": null,
+            "median": null,
+            "p75": null,
+            "p90": null,
+            "max": null
+          }
+        },
+        "unissued_age": {
+          "name": "Age since filing for permits without a recorded issue date",
+          "start_event": "filed_date",
+          "end_event": "snapshot_date",
+          "unit": "permit numbers without an issue date",
+          "duration_unit": "calendar days",
+          "denominator_n": 2033,
+          "valid_n": 2033,
+          "excluded_n": 0,
+          "exclusions": {},
+          "same_day_n": 0,
+          "distribution": {
+            "min": 343.0,
+            "p25": 488.0,
+            "median": 665.0,
+            "p75": 883.0,
+            "p90": 994.0,
+            "max": 1072.0
+          }
+        }
+      },
+      "by_type": [
+        {
+          "label": "1 · new construction",
+          "n": 34,
+          "no_issue_date": 15,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 34,
+            "valid_n": 19,
+            "excluded_n": 15,
+            "exclusions": {
+              "missing_end": 15
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": 83.0,
+              "p25": 153.0,
+              "median": 175.0,
+              "p75": 241.5,
+              "p90": 272.59999999999997,
+              "max": 394.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 15,
+            "valid_n": 15,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 356.0,
+              "p25": 501.0,
+              "median": 761.0,
+              "p75": 1070.0,
+              "p90": 1070.0,
+              "max": 1070.0
+            }
+          }
+        },
+        {
+          "label": "2 · new construction wood frame",
+          "n": 50,
+          "no_issue_date": 23,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 50,
+            "valid_n": 27,
+            "excluded_n": 23,
+            "exclusions": {
+              "missing_end": 23
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": 64.0,
+              "p25": 131.5,
+              "median": 232.0,
+              "p75": 295.0,
+              "p90": 391.8000000000002,
+              "max": 671.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 23,
+            "valid_n": 23,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 351.0,
+              "p25": 425.0,
+              "median": 504.0,
+              "p75": 641.0,
+              "p90": 758.4,
+              "max": 806.0
+            }
+          }
+        },
+        {
+          "label": "3 · additions alterations or repairs",
+          "n": 1910,
+          "no_issue_date": 314,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 1910,
+            "valid_n": 1595,
+            "excluded_n": 315,
+            "exclusions": {
+              "missing_end": 314,
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 2,
+            "distribution": {
+              "min": 0.0,
+              "p25": 81.0,
+              "median": 137.0,
+              "p75": 231.5,
+              "p90": 347.2000000000003,
+              "max": 902.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 314,
+            "valid_n": 314,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 343.0,
+              "p25": 497.0,
+              "median": 710.5,
+              "p75": 909.75,
+              "p90": 1021.7,
+              "max": 1071.0
+            }
+          }
+        },
+        {
+          "label": "4 · sign - erect",
+          "n": 1218,
+          "no_issue_date": 146,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 1218,
+            "valid_n": 1072,
+            "excluded_n": 146,
+            "exclusions": {
+              "missing_end": 146
+            },
+            "same_day_n": 254,
+            "distribution": {
+              "min": 0.0,
+              "p25": 1.0,
+              "median": 13.0,
+              "p75": 35.0,
+              "p90": 109.0,
+              "max": 677.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 146,
+            "valid_n": 146,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 355.0,
+              "p25": 533.0,
+              "median": 693.0,
+              "p75": 889.0,
+              "p90": 950.0,
+              "max": 1069.0
+            }
+          }
+        },
+        {
+          "label": "5 · grade or quarry or fill or excavate",
+          "n": 6,
+          "no_issue_date": 2,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 6,
+            "valid_n": 4,
+            "excluded_n": 2,
+            "exclusions": {
+              "missing_end": 2
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": 1.0,
+              "p25": 3.25,
+              "median": 82.0,
+              "p75": 178.0,
+              "p90": 210.4,
+              "max": 232.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 2,
+            "valid_n": 2,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 757.0,
+              "p25": 766.0,
+              "median": 775.0,
+              "p75": 784.0,
+              "p90": 789.4,
+              "max": 793.0
+            }
+          }
+        },
+        {
+          "label": "6 · demolitions",
+          "n": 55,
+          "no_issue_date": 11,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 55,
+            "valid_n": 44,
+            "excluded_n": 11,
+            "exclusions": {
+              "missing_end": 11
+            },
+            "same_day_n": 2,
+            "distribution": {
+              "min": 0.0,
+              "p25": 50.5,
+              "median": 128.0,
+              "p75": 254.5,
+              "p90": 313.20000000000016,
+              "max": 820.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 11,
+            "valid_n": 11,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 370.0,
+              "p25": 391.5,
+              "median": 497.0,
+              "p75": 619.5,
+              "p90": 1031.0,
+              "max": 1031.0
+            }
+          }
+        },
+        {
+          "label": "7 · wall or painted sign",
+          "n": 105,
+          "no_issue_date": 8,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 105,
+            "valid_n": 97,
+            "excluded_n": 8,
+            "exclusions": {
+              "missing_end": 8
+            },
+            "same_day_n": 23,
+            "distribution": {
+              "min": 0.0,
+              "p25": 1.0,
+              "median": 5.0,
+              "p75": 35.0,
+              "p90": 64.20000000000002,
+              "max": 325.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 8,
+            "valid_n": 8,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 352.0,
+              "p25": 443.75,
+              "median": 535.5,
+              "p75": 658.5,
+              "p90": 851.0999999999999,
+              "max": 1052.0
+            }
+          }
+        },
+        {
+          "label": "8 · otc alterations permit",
+          "n": 43816,
+          "no_issue_date": 1879,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 43816,
+            "valid_n": 41934,
+            "excluded_n": 1882,
+            "exclusions": {
+              "missing_end": 1879,
+              "negative_recorded_interval": 3
+            },
+            "same_day_n": 24523,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 7.0,
+              "p90": 43.0,
+              "max": 997.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 1879,
+            "valid_n": 1879,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 343.0,
+              "p25": 511.0,
+              "median": 705.0,
+              "p75": 895.5,
+              "p90": 1002.0,
+              "max": 1072.0
+            }
+          }
+        },
+        {
+          "label": "9 · Description unavailable",
+          "n": 287,
+          "no_issue_date": 64,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 287,
+            "valid_n": 223,
+            "excluded_n": 64,
+            "exclusions": {
+              "missing_end": 64
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": 8.0,
+              "p25": 26.0,
+              "median": 47.0,
+              "p75": 92.5,
+              "p90": 160.8,
+              "max": 357.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 64,
+            "valid_n": 64,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 350.0,
+              "p25": 387.0,
+              "median": 413.5,
+              "p75": 429.0,
+              "p90": 448.1,
+              "max": 469.0
+            }
+          }
+        }
+      ],
+      "by_status": [
+        {
+          "label": "approved",
+          "n": 103,
+          "no_issue_date": 93,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 103,
+            "valid_n": 10,
+            "excluded_n": 93,
+            "exclusions": {
+              "missing_end": 93
+            },
+            "same_day_n": 6,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 1.0,
+              "p90": 1.299999999999999,
+              "max": 4.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 93,
+            "valid_n": 93,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 352.0,
+              "p25": 463.0,
+              "median": 685.0,
+              "p75": 917.0,
+              "p90": 1007.0,
+              "max": 1070.0
+            }
+          }
+        },
+        {
+          "label": "cancelled",
+          "n": 470,
+          "no_issue_date": 24,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 470,
+            "valid_n": 446,
+            "excluded_n": 24,
+            "exclusions": {
+              "missing_end": 24
+            },
+            "same_day_n": 290,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 3.75,
+              "p90": 51.0,
+              "max": 493.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 24,
+            "valid_n": 24,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 357.0,
+              "p25": 561.5,
+              "median": 872.0,
+              "p75": 1035.75,
+              "p90": 1051.7,
+              "max": 1069.0
+            }
+          }
+        },
+        {
+          "label": "complete",
+          "n": 34030,
+          "no_issue_date": 2,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 34030,
+            "valid_n": 34026,
+            "excluded_n": 4,
+            "exclusions": {
+              "missing_end": 2,
+              "negative_recorded_interval": 2
+            },
+            "same_day_n": 19905,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 8.0,
+              "p90": 46.0,
+              "max": 850.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 2,
+            "valid_n": 2,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 537.0,
+              "p25": 644.25,
+              "median": 751.5,
+              "p75": 858.75,
+              "p90": 923.1,
+              "max": 966.0
+            }
+          }
+        },
+        {
+          "label": "expired",
+          "n": 614,
+          "no_issue_date": 0,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 614,
+            "valid_n": 614,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 218,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 5.0,
+              "p75": 25.0,
+              "p90": 76.70000000000005,
+              "max": 404.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        },
+        {
+          "label": "filed",
+          "n": 1937,
+          "no_issue_date": 1936,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 1937,
+            "valid_n": 0,
+            "excluded_n": 1937,
+            "exclusions": {
+              "missing_end": 1936,
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 1936,
+            "valid_n": 1936,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 343.0,
+              "p25": 488.0,
+              "median": 664.5,
+              "p75": 882.0,
+              "p90": 993.5,
+              "max": 1072.0
+            }
+          }
+        },
+        {
+          "label": "issued",
+          "n": 9765,
+          "no_issue_date": 0,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 9765,
+            "valid_n": 9765,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 4342,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 2.0,
+              "p75": 40.0,
+              "p90": 172.0,
+              "max": 997.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        },
+        {
+          "label": "plancheck",
+          "n": 4,
+          "no_issue_date": 4,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 4,
+            "valid_n": 0,
+            "excluded_n": 4,
+            "exclusions": {
+              "missing_end": 4
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 4,
+            "valid_n": 4,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 719.0,
+              "p25": 779.0,
+              "median": 841.5,
+              "p75": 884.0,
+              "p90": 884.0,
+              "max": 884.0
+            }
+          }
+        },
+        {
+          "label": "reinstated",
+          "n": 108,
+          "no_issue_date": 0,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 108,
+            "valid_n": 107,
+            "excluded_n": 1,
+            "exclusions": {
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 29,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 16.0,
+              "p75": 108.5,
+              "p90": 256.6000000000001,
+              "max": 567.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        },
+        {
+          "label": "revoked",
+          "n": 2,
+          "no_issue_date": 0,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 2,
+            "valid_n": 2,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 1,
+            "distribution": {
+              "min": 0.0,
+              "p25": 1.75,
+              "median": 3.5,
+              "p75": 5.25,
+              "p90": 6.3,
+              "max": 7.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        },
+        {
+          "label": "suspend",
+          "n": 46,
+          "no_issue_date": 1,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 46,
+            "valid_n": 45,
+            "excluded_n": 1,
+            "exclusions": {
+              "missing_end": 1
+            },
+            "same_day_n": 13,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 9.0,
+              "p75": 51.0,
+              "p90": 200.8000000000001,
+              "max": 497.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 1,
+            "valid_n": 1,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 413.0,
+              "p25": 413.0,
+              "median": 413.0,
+              "p75": 413.0,
+              "p90": 413.0,
+              "max": 413.0
+            }
+          }
+        },
+        {
+          "label": "withdrawn",
+          "n": 402,
+          "no_issue_date": 402,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 402,
+            "valid_n": 0,
+            "excluded_n": 402,
+            "exclusions": {
+              "missing_end": 402
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 402,
+            "valid_n": 402,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 345.0,
+              "p25": 531.25,
+              "median": 754.0,
+              "p75": 908.75,
+              "p90": 1009.7,
+              "max": 1071.0
+            }
+          }
+        }
+      ],
+      "by_route": [
+        {
+          "label": "Over the counter",
+          "n": 43106,
+          "no_issue_date": 1,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 43106,
+            "valid_n": 43103,
+            "excluded_n": 3,
+            "exclusions": {
+              "missing_end": 1,
+              "negative_recorded_interval": 2
+            },
+            "same_day_n": 24800,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 8.0,
+              "p90": 45.0,
+              "max": 997.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 1,
+            "valid_n": 1,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 611.0,
+              "p25": 611.0,
+              "median": 611.0,
+              "p75": 611.0,
+              "p90": 611.0,
+              "max": 611.0
+            }
+          }
+        },
+        {
+          "label": "In-house review",
+          "n": 2307,
+          "no_issue_date": 394,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 2307,
+            "valid_n": 1912,
+            "excluded_n": 395,
+            "exclusions": {
+              "missing_end": 394,
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 4,
+            "distribution": {
+              "min": 0.0,
+              "p25": 69.0,
+              "median": 128.0,
+              "p75": 222.25,
+              "p90": 334.9000000000001,
+              "max": 902.0
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 394,
+            "valid_n": 394,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 343.0,
+              "p25": 429.75,
+              "median": 610.5,
+              "p75": 858.75,
+              "p90": 986.7,
+              "max": 1071.0
+            }
+          }
+        },
+        {
+          "label": "Both route indicators",
+          "n": 0,
+          "no_issue_date": 0,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 0,
+            "valid_n": 0,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        },
+        {
+          "label": "Route unconfirmed",
+          "n": 2068,
+          "no_issue_date": 2067,
+          "filed_to_issue": {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 2068,
+            "valid_n": 0,
+            "excluded_n": 2068,
+            "exclusions": {
+              "missing_end": 2067,
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          },
+          "unissued_age": {
+            "name": "Age since filing for permits without a recorded issue date",
+            "start_event": "filed_date",
+            "end_event": "snapshot_date",
+            "unit": "permit numbers without an issue date",
+            "duration_unit": "calendar days",
+            "denominator_n": 2067,
+            "valid_n": 2067,
+            "excluded_n": 0,
+            "exclusions": {},
+            "same_day_n": 0,
+            "distribution": {
+              "min": 343.0,
+              "p25": 513.0,
+              "median": 702.0,
+              "p75": 896.0,
+              "p90": 1001.4000000000001,
+              "max": 1072.0
+            }
+          }
+        }
+      ],
+      "route_evidence": {
+        "filed_permits_with_review_record": 2307,
+        "filed_permits_with_in_house_issuance_label": 1913,
+        "filed_permits_with_otc_issuance_label": 43106,
+        "both_indicators": 0,
+        "rule": "Any published plan-review row or In-House issuance label is in-house evidence. OTC requires a published OTC issuance label. These checks allow any addendum. Both indicators are reported separately."
+      },
+      "in_house": {
+        "label": "All identified in-house permits",
+        "n": 2307,
+        "no_issue_date": 394,
+        "filed_to_issue": {
+          "name": "Filing to recorded issuance",
+          "start_event": "filed_date",
+          "end_event": "issued_date",
+          "unit": "permit numbers",
+          "duration_unit": "calendar days",
+          "denominator_n": 2307,
+          "valid_n": 1912,
+          "excluded_n": 395,
+          "exclusions": {
+            "missing_end": 394,
+            "negative_recorded_interval": 1
+          },
+          "same_day_n": 4,
+          "distribution": {
+            "min": 0.0,
+            "p25": 69.0,
+            "median": 128.0,
+            "p75": 222.25,
+            "p90": 334.9000000000001,
+            "max": 902.0
+          }
+        },
+        "unissued_age": {
+          "name": "Age since filing for permits without a recorded issue date",
+          "start_event": "filed_date",
+          "end_event": "snapshot_date",
+          "unit": "permit numbers without an issue date",
+          "duration_unit": "calendar days",
+          "denominator_n": 394,
+          "valid_n": 394,
+          "excluded_n": 0,
+          "exclusions": {},
+          "same_day_n": 0,
+          "distribution": {
+            "min": 343.0,
+            "p25": 429.75,
+            "median": 610.5,
+            "p75": 858.75,
+            "p90": 986.7,
+            "max": 1071.0
+          }
+        }
+      },
+      "complete_type3": {
+        "label": "Issued type 3 permits numbered 2024–25 with a complete base routing record",
+        "n": 1566,
+        "no_issue_date": 0,
+        "filed_to_issue": {
+          "name": "Filing to recorded issuance",
+          "start_event": "filed_date",
+          "end_event": "issued_date",
+          "unit": "permit numbers",
+          "duration_unit": "calendar days",
+          "denominator_n": 1566,
+          "valid_n": 1566,
+          "excluded_n": 0,
+          "exclusions": {},
+          "same_day_n": 2,
+          "distribution": {
+            "min": 0.0,
+            "p25": 79.25,
+            "median": 136.0,
+            "p75": 230.0,
+            "p90": 344.0,
+            "max": 902.0
+          }
+        },
+        "unissued_age": {
+          "name": "Age since filing for permits without a recorded issue date",
+          "start_event": "filed_date",
+          "end_event": "snapshot_date",
+          "unit": "permit numbers without an issue date",
+          "duration_unit": "calendar days",
+          "denominator_n": 0,
+          "valid_n": 0,
+          "excluded_n": 0,
+          "exclusions": {},
+          "same_day_n": 0,
+          "distribution": {
+            "min": null,
+            "p25": null,
+            "median": null,
+            "p75": null,
+            "p90": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "datasets": [
+      {
+        "source_id": "SF-076",
+        "name": "Building permits",
+        "unit": "permit-address records",
+        "scope": "All register rows filed from 1 January 2024 through 31 December 2025. A permit can have more than one address row.",
+        "rows": 51236,
+        "dataset_url": "https://data.sf.gov/d/i98e-djp9",
+        "query": "filed_date between '2024-01-01T00:00:00' and '2025-12-31T23:59:59'",
+        "sha256": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "retrieved_at_utc": "2026-12-09T14:49:06+00:00",
+        "columns": 45,
+        "latest_row_data_as_of": "2026-12-08",
+        "units": {
+          "permit_numbers": 47481,
+          "permit_numbers_with_multiple_address_rows": 3243
+        },
+        "measures": [
+          {
+            "name": "Filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit numbers",
+            "duration_unit": "calendar days",
+            "denominator_n": 47481,
+            "valid_n": 45015,
+            "excluded_n": 2466,
+            "exclusions": {
+              "missing_end": 2462,
+              "negative_recorded_interval": 4
+            },
+            "same_day_n": 24804,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 13.0,
+              "p90": 67.0,
+              "max": 997.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "filed_date",
+          "valid_n": 51236,
+          "first": "2024-01-02",
+          "last": "2025-12-31"
+        }
+      },
+      {
+        "source_id": "SF-077",
+        "name": "Permit issuance metrics",
+        "unit": "permit or addendum issuance records",
+        "scope": "All issuance-metric rows whose own filing date was in 2024 or 2025. A numbered addendum can have its own filing date.",
+        "rows": 45828,
+        "dataset_url": "https://data.sf.gov/d/gzxm-jz5j",
+        "query": "filed_date between '2024-01-01T00:00:00' and '2025-12-31T23:59:59'",
+        "sha256": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "retrieved_at_utc": "2026-12-09T14:49:33+00:00",
+        "columns": 16,
+        "latest_row_data_as_of": "2026-12-09",
+        "units": {
+          "permit_numbers": 45506,
+          "rows_without_identifier": 0,
+          "numbered_addendum_rows": 613,
+          "base_rows": 45215,
+          "permit_addendum_ids": 45828
+        },
+        "measures": [
+          {
+            "name": "Filing to recorded issuance, all issuance records",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit or addendum issuance records",
+            "duration_unit": "calendar days",
+            "denominator_n": 45828,
+            "valid_n": 45825,
+            "excluded_n": 3,
+            "exclusions": {
+              "negative_recorded_interval": 3
+            },
+            "same_day_n": 24829,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 14.0,
+              "p90": 77.0,
+              "max": 997.0
+            }
+          },
+          {
+            "name": "In-House filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit or addendum issuance records",
+            "duration_unit": "calendar days",
+            "denominator_n": 2529,
+            "valid_n": 2528,
+            "excluded_n": 1,
+            "exclusions": {
+              "negative_recorded_interval": 1
+            },
+            "same_day_n": 7,
+            "distribution": {
+              "min": 0.0,
+              "p25": 70.75,
+              "median": 133.0,
+              "p75": 227.0,
+              "p90": 338.3000000000002,
+              "max": 902.0
+            }
+          },
+          {
+            "name": "OTC filing to recorded issuance",
+            "start_event": "filed_date",
+            "end_event": "issued_date",
+            "unit": "permit or addendum issuance records",
+            "duration_unit": "calendar days",
+            "denominator_n": 43299,
+            "valid_n": 43297,
+            "excluded_n": 2,
+            "exclusions": {
+              "negative_recorded_interval": 2
+            },
+            "same_day_n": 24822,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 8.0,
+              "p90": 46.0,
+              "max": 997.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "filed_date",
+          "valid_n": 45828,
+          "first": "2024-01-02",
+          "last": "2025-12-31"
+        }
+      },
+      {
+        "source_id": "SF-078",
+        "name": "Plan review metrics",
+        "unit": "station review records",
+        "scope": "All published review rows with a 2024 or 2025 filing date or a permit number beginning with either year. Includes reviews outside the filing-register cohort.",
+        "rows": 42578,
+        "dataset_url": "https://data.sf.gov/d/5bat-azvb",
+        "query": "(filed_date between '2024-01-01T00:00:00' and '2025-12-31T23:59:59') or (bpa >= '2024' and bpa < '2026')",
+        "sha256": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+        "retrieved_at_utc": "2026-12-09T14:50:21+00:00",
+        "columns": 25,
+        "latest_row_data_as_of": "2026-12-09",
+        "units": {
+          "review_record_ids": 42578,
+          "rows_without_identifier": 0,
+          "permit_numbers": 2963,
+          "base_rows": 32619,
+          "numbered_addendum_rows": 9959,
+          "rows_linked_to_identified_in_house_permits": 29899
+        },
+        "measures": [
+          {
+            "name": "First Review",
+            "start_event": "start_date",
+            "end_event": "finish_date",
+            "unit": "station review records",
+            "duration_unit": "calendar days",
+            "denominator_n": 14842,
+            "valid_n": 13809,
+            "excluded_n": 1033,
+            "exclusions": {
+              "missing_end": 121,
+              "negative_recorded_interval": 912
+            },
+            "same_day_n": 148,
+            "distribution": {
+              "min": 0.0,
+              "p25": 7.0,
+              "median": 18.0,
+              "p75": 38.0,
+              "p90": 62.0,
+              "max": 720.0
+            }
+          },
+          {
+            "name": "Recheck",
+            "start_event": "start_date",
+            "end_event": "finish_date",
+            "unit": "station review records",
+            "duration_unit": "calendar days",
+            "denominator_n": 27736,
+            "valid_n": 27533,
+            "excluded_n": 203,
+            "exclusions": {
+              "missing_end": 176,
+              "negative_recorded_interval": 27
+            },
+            "same_day_n": 8104,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 3.0,
+              "p75": 8.0,
+              "p90": 15.0,
+              "max": 2732.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "start_date",
+          "valid_n": 42578,
+          "first": "2018-04-25",
+          "last": "2026-12-08"
+        }
+      },
+      {
+        "source_id": "SF-079",
+        "name": "Permit routing",
+        "unit": "station visit records",
+        "scope": "Every routing row returned for the identified in-house permits, including numbered addenda. Other filed permits were outside this extraction query.",
+        "rows": 47080,
+        "dataset_url": "https://data.sf.gov/d/87xy-gk8d",
+        "query": "application_number in(<cohort_permit_numbers.txt>), all rows per permit, batches of 150",
+        "sha256": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a",
+        "retrieved_at_utc": "2026-12-09T14:51:34+00:00",
+        "columns": 20,
+        "latest_row_data_as_of": "2026-12-09",
+        "units": {
+          "routing_record_ids": 47080,
+          "rows_without_identifier": 0,
+          "permit_numbers": 2307,
+          "in_house_permit_numbers_queried": 2307,
+          "queried_permit_numbers_without_routing": 0,
+          "base_rows": 44399,
+          "numbered_addendum_rows": 2681
+        },
+        "measures": [
+          {
+            "name": "Base permit station visit",
+            "start_event": "arrive",
+            "end_event": "finish_date",
+            "unit": "station visit records",
+            "duration_unit": "calendar days",
+            "denominator_n": 44399,
+            "valid_n": 43027,
+            "excluded_n": 1372,
+            "exclusions": {
+              "date_before_2000": 3,
+              "missing_both_dates": 840,
+              "missing_end": 490,
+              "negative_recorded_interval": 39
+            },
+            "same_day_n": 12647,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 5.0,
+              "p75": 14.0,
+              "p90": 37.0,
+              "max": 7319.0
+            }
+          },
+          {
+            "name": "Numbered addendum station visit",
+            "start_event": "arrive",
+            "end_event": "finish_date",
+            "unit": "station visit records",
+            "duration_unit": "calendar days",
+            "denominator_n": 2681,
+            "valid_n": 2341,
+            "excluded_n": 340,
+            "exclusions": {
+              "missing_both_dates": 193,
+              "missing_end": 145,
+              "negative_recorded_interval": 2
+            },
+            "same_day_n": 498,
+            "distribution": {
+              "min": 0.0,
+              "p25": 1.0,
+              "median": 7.0,
+              "p75": 18.0,
+              "p90": 39.0,
+              "max": 1482.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "arrive",
+          "valid_n": 46045,
+          "first": "2005-08-14",
+          "last": "2026-12-08"
+        }
+      },
+      {
+        "source_id": "SF-080",
+        "name": "Completeness checks",
+        "unit": "submission records",
+        "scope": "Entire published extract across all available dates. The submission identifier does not provide a verified link to the building register.",
+        "rows": 7110,
+        "dataset_url": "https://data.sf.gov/d/abh5-gwaq",
+        "query": "all rows",
+        "sha256": "e0ff8640214e9dbf2dacbb4029ddbc0422c419662eb008654c60bf2668ad8e4c",
+        "retrieved_at_utc": "2026-12-09T14:51:36+00:00",
+        "columns": 10,
+        "latest_row_data_as_of": "2026-12-09",
+        "units": {
+          "submission_ids": 7110,
+          "rows_without_identifier": 0
+        },
+        "measures": [
+          {
+            "name": "Recorded completeness check",
+            "start_event": "start_date",
+            "end_event": "end_date",
+            "unit": "submission records",
+            "duration_unit": "calendar days",
+            "denominator_n": 7110,
+            "valid_n": 6957,
+            "excluded_n": 153,
+            "exclusions": {
+              "missing_end": 72,
+              "negative_recorded_interval": 81
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": 1.0,
+              "p25": 7.0,
+              "median": 13.0,
+              "p75": 17.0,
+              "p90": 20.0,
+              "max": 42.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "start_date",
+          "valid_n": 7110,
+          "first": "2023-12-28",
+          "last": "2026-12-08"
+        }
+      },
+      {
+        "source_id": "SF-081",
+        "name": "Planning review metrics",
+        "unit": "Planning project-stage records",
+        "scope": "Entire published extract across all available dates. A Planning project can have several stage records. There is no verified link to the filing register.",
+        "rows": 67954,
+        "dataset_url": "https://data.sf.gov/d/d4jk-jw33",
+        "query": "all rows",
+        "sha256": "b39899b8fad5ae43e3d1f8d3478f4cb4c06419f76b7aa44fb09d9680bb5c1087",
+        "retrieved_at_utc": "2026-12-09T14:51:43+00:00",
+        "columns": 14,
+        "latest_row_data_as_of": "2026-12-07",
+        "units": {
+          "planning_project_ids": 45506,
+          "rows_without_identifier": 0,
+          "publisher_flagged_rows": 342
+        },
+        "measures": [
+          {
+            "name": "accepted to approved",
+            "start_event": "start_event_date",
+            "end_event": "end_event_date",
+            "unit": "Planning project-stage records",
+            "duration_unit": "calendar days",
+            "denominator_n": 16235,
+            "valid_n": 14980,
+            "excluded_n": 1255,
+            "exclusions": {
+              "missing_end": 1211,
+              "negative_recorded_interval": 44
+            },
+            "same_day_n": 436,
+            "distribution": {
+              "min": 0.0,
+              "p25": 91.75,
+              "median": 193.0,
+              "p75": 384.0,
+              "p90": 720.0,
+              "max": 3990.0
+            }
+          },
+          {
+            "name": "completeness check",
+            "start_event": "start_event_date",
+            "end_event": "end_event_date",
+            "unit": "Planning project-stage records",
+            "duration_unit": "calendar days",
+            "denominator_n": 3267,
+            "valid_n": 3161,
+            "excluded_n": 106,
+            "exclusions": {
+              "missing_end": 57,
+              "publisher_potential_error": 49
+            },
+            "same_day_n": 250,
+            "distribution": {
+              "min": 0.0,
+              "p25": 7.0,
+              "median": 15.0,
+              "p75": 20.0,
+              "p90": 23.0,
+              "max": 387.0
+            }
+          },
+          {
+            "name": "first plan review",
+            "start_event": "start_event_date",
+            "end_event": "end_event_date",
+            "unit": "Planning project-stage records",
+            "duration_unit": "calendar days",
+            "denominator_n": 45506,
+            "valid_n": 3067,
+            "excluded_n": 42439,
+            "exclusions": {
+              "missing_both_dates": 29267,
+              "missing_end": 13141,
+              "missing_start": 4,
+              "negative_recorded_interval": 27
+            },
+            "same_day_n": 19,
+            "distribution": {
+              "min": 0.0,
+              "p25": 24.0,
+              "median": 30.0,
+              "p75": 75.0,
+              "p90": 335.2000000000003,
+              "max": 3668.0
+            }
+          },
+          {
+            "name": "resubmission review",
+            "start_event": "start_event_date",
+            "end_event": "end_event_date",
+            "unit": "Planning project-stage records",
+            "duration_unit": "calendar days",
+            "denominator_n": 2946,
+            "valid_n": 2602,
+            "excluded_n": 344,
+            "exclusions": {
+              "missing_both_dates": 7,
+              "missing_end": 44,
+              "publisher_potential_error": 293
+            },
+            "same_day_n": 166,
+            "distribution": {
+              "min": 0.0,
+              "p25": 7.0,
+              "median": 14.0,
+              "p75": 28.0,
+              "p90": 50.0,
+              "max": 1135.0
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "start_event_date",
+          "valid_n": 38676,
+          "first": "2011-03-10",
+          "last": "2026-12-07"
+        }
+      },
+      {
+        "source_id": "SF-082",
+        "name": "PermitSF",
+        "unit": "platform records",
+        "scope": "Entire published platform extract, including permit types and special-event intake records. These records describe a separate population from the 2024–25 register.",
+        "rows": 15881,
+        "dataset_url": "https://data.sf.gov/d/tyz3-vt28",
+        "query": "all rows",
+        "sha256": "aeac4c4cf9c2ad9e645c85e4cb3ea8b22ca22f1663d400f0dd97d539085bead5",
+        "retrieved_at_utc": "2026-12-09T14:52:01+00:00",
+        "columns": 21,
+        "latest_row_data_as_of": "2026-12-09",
+        "units": {
+          "platform_record_ids": 15881,
+          "rows_without_identifier": 0
+        },
+        "measures": [
+          {
+            "name": "Building Permit submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 5276,
+            "valid_n": 4561,
+            "excluded_n": 715,
+            "exclusions": {
+              "missing_end": 715
+            },
+            "same_day_n": 1278,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 2.0,
+              "p75": 6.0,
+              "p90": 14.0,
+              "max": 189.0
+            }
+          },
+          {
+            "name": "Electrical Permit submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 3733,
+            "valid_n": 3301,
+            "excluded_n": 432,
+            "exclusions": {
+              "missing_end": 432
+            },
+            "same_day_n": 2136,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 1.0,
+              "p90": 5.0,
+              "max": 84.0
+            }
+          },
+          {
+            "name": "Fire Permit submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 2476,
+            "valid_n": 2054,
+            "excluded_n": 422,
+            "exclusions": {
+              "missing_end": 422
+            },
+            "same_day_n": 3,
+            "distribution": {
+              "min": 0.0,
+              "p25": 6.0,
+              "median": 12.0,
+              "p75": 22.0,
+              "p90": 50.0,
+              "max": 245.0
+            }
+          },
+          {
+            "name": "Plumbing Permit submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 3814,
+            "valid_n": 3417,
+            "excluded_n": 397,
+            "exclusions": {
+              "missing_end": 397
+            },
+            "same_day_n": 2181,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 1.0,
+              "p90": 5.0,
+              "max": 79.0
+            }
+          },
+          {
+            "name": "Special event intake form submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 581,
+            "valid_n": 543,
+            "excluded_n": 38,
+            "exclusions": {
+              "missing_end": 38
+            },
+            "same_day_n": 167,
+            "distribution": {
+              "min": 0.0,
+              "p25": 0.0,
+              "median": 1.0,
+              "p75": 2.0,
+              "p90": 4.0,
+              "max": 76.0
+            }
+          },
+          {
+            "name": "Unclassified (Reroofing permit) submission to recorded issuance",
+            "start_event": "submitted_date",
+            "end_event": "permit_issued_date",
+            "unit": "platform records",
+            "duration_unit": "calendar days",
+            "denominator_n": 1,
+            "valid_n": 0,
+            "excluded_n": 1,
+            "exclusions": {
+              "missing_end": 1
+            },
+            "same_day_n": 0,
+            "distribution": {
+              "min": null,
+              "p25": null,
+              "median": null,
+              "p75": null,
+              "p90": null,
+              "max": null
+            }
+          }
+        ],
+        "start_date_coverage": {
+          "field": "submitted_date",
+          "valid_n": 15881,
+          "first": "2026-02-10",
+          "last": "2026-12-09"
+        }
+      }
+    ],
+    "methodology": "All rows in each frozen extract were processed. Calendar days are differences between dates. Invalid or missing endpoints are retained in denominators and excluded from the timing distribution. Percentiles use linear interpolation. Ages for records without an issue date measure time since filing at the snapshot. A closed case can also lack an issue date."
+  },
+  "stage_intervals": [
+    {
+      "name": "All filed permits · filing to issuance",
+      "start_event": "filed_date",
+      "end_event": "issued_date",
+      "unit": "calendar days",
+      "duration_unit": "calendar days",
+      "denominator_n": 47481,
+      "valid_n": 45015,
+      "excluded_n": 2466,
+      "exclusions": {
+        "missing_end": 2462,
+        "negative_recorded_interval": 4
+      },
+      "same_day_n": 24804,
+      "distribution": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 13.0,
+        "p90": 67.0,
+        "max": 997.0
+      },
+      "id": "all-filings-filed-to-issued",
+      "sample": "Every distinct San Francisco building permit filed in 2024 or 2025.",
+      "observation_period": {
+        "filings": "2024–25",
+        "snapshot": "2026-12-09"
+      },
+      "limits": [
+        "Permits with no usable issue date have no observed filing-to-issuance duration."
+      ],
+      "calculation_reference": "sf_population.assess_population · elapsed calendar dates per distinct permit number",
+      "source_ids": [
+        "SF-076"
+      ]
+    },
+    {
+      "name": "In-house permits · filing to issuance",
+      "start_event": "filed_date",
+      "end_event": "issued_date",
+      "unit": "calendar days",
+      "duration_unit": "calendar days",
+      "denominator_n": 2307,
+      "valid_n": 1912,
+      "excluded_n": 395,
+      "exclusions": {
+        "missing_end": 394,
+        "negative_recorded_interval": 1
+      },
+      "same_day_n": 4,
+      "distribution": {
+        "min": 0.0,
+        "p25": 69.0,
+        "median": 128.0,
+        "p75": 222.25,
+        "p90": 334.9000000000001,
+        "max": 902.0
+      },
+      "id": "all-in-house-filed-to-issued",
+      "sample": "Every identified in-house permit filed in 2024–25, across all types and statuses.",
+      "observation_period": {
+        "filings": "2024–25",
+        "snapshot": "2026-12-09"
+      },
+      "limits": [
+        "Permits with no usable issue date have no observed filing-to-issuance duration."
+      ],
+      "calculation_reference": "sf_population.assess_population · elapsed calendar dates per distinct permit number",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "population_without_issuance_n": 394
+    },
+    {
+      "id": "all-in-house-permit-centre-arrival-to-filed",
+      "name": "Permit Center receipt to formal filing",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078",
+        "SF-079"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "First recorded PERMIT-CTR arrival on the base permit",
+      "end_event": "Building Permits filed_date",
+      "denominator_n": 2307,
+      "valid_n": 1939,
+      "excluded_n": 368,
+      "exclusions": {
+        "date_before_2000": 2,
+        "missing_start": 342,
+        "negative_recorded_interval": 24
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 11.0,
+        "median": 20.0,
+        "p75": 39.5,
+        "p90": 83.0,
+        "max": 7319.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2005-08-14",
+        "valid_start_max": "2025-12-29",
+        "valid_end_max": "2025-12-31",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+        "SF-079": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a"
+      }
+    },
+    {
+      "id": "all-in-house-permit-centre-span",
+      "name": "Permit Center receipt to last recorded Permit Center finish",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078",
+        "SF-079"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "First recorded PERMIT-CTR arrival",
+      "end_event": "Last recorded PERMIT-CTR finish on the base permit",
+      "denominator_n": 2307,
+      "valid_n": 1963,
+      "excluded_n": 344,
+      "exclusions": {
+        "date_before_2000": 2,
+        "missing_both_dates": 342
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 9.0,
+        "median": 15.0,
+        "p75": 23.0,
+        "p90": 57.799999999999955,
+        "max": 7319.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2005-08-14",
+        "valid_start_max": "2025-12-29",
+        "valid_end_max": "2026-02-09",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "Records may cover multiple visits to the Permit Center."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+        "SF-079": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a"
+      }
+    },
+    {
+      "id": "all-in-house-filed-to-first-response",
+      "name": "Formal filing to the first recorded initial review finish",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "Building Permits filed_date",
+      "end_event": "Earliest finish_date on a base-permit First Review record",
+      "denominator_n": 2307,
+      "valid_n": 1863,
+      "excluded_n": 444,
+      "exclusions": {
+        "missing_end": 21,
+        "negative_recorded_interval": 423
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 3.0,
+        "median": 6.0,
+        "p75": 20.0,
+        "p90": 45.799999999999955,
+        "max": 447.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-01-02",
+        "valid_start_max": "2025-12-31",
+        "valid_end_max": "2026-10-14",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "The dates describe recorded finishes of base-permit First Review records. Each permit requires a finish date on every such record. Departments can review plans concurrently. The finish records do not establish when the applicant received a response."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-filed-to-last-initial-response",
+      "name": "Formal filing to the last recorded initial review finish",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "Building Permits filed_date",
+      "end_event": "Latest finish_date on a base-permit First Review record",
+      "denominator_n": 2307,
+      "valid_n": 2214,
+      "excluded_n": 93,
+      "exclusions": {
+        "missing_end": 21,
+        "negative_recorded_interval": 72
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 20.25,
+        "median": 39.0,
+        "p75": 59.75,
+        "p90": 120.0,
+        "max": 720.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-01-02",
+        "valid_start_max": "2025-12-31",
+        "valid_end_max": "2026-11-30",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "The dates describe recorded finishes of base-permit First Review records. Each permit requires a finish date on every such record. Departments can review plans concurrently. The finish records do not establish when the applicant received a response."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-earliest-to-latest-first-review-same-permit",
+      "name": "First to last initial review finish for the same permit",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "Earliest base-permit First Review finish",
+      "end_event": "Latest base-permit First Review finish",
+      "denominator_n": 2307,
+      "valid_n": 1863,
+      "excluded_n": 444,
+      "exclusions": {
+        "filing_to_earliest_review_missing_end": 21,
+        "filing_to_earliest_review_negative_recorded_interval": 423
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 1.0,
+        "median": 21.0,
+        "p75": 44.0,
+        "p90": 78.79999999999995,
+        "max": 687.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-01-04",
+        "valid_start_max": "2026-10-14",
+        "valid_end_max": "2026-11-30",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "The dates describe recorded finishes of base-permit First Review records. Each permit requires a finish date on every such record. Departments can review plans concurrently. The finish records do not establish when the applicant received a response.",
+        "The first finish must fall on or after formal filing."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-comments-to-next-arrival",
+      "name": "Review comments recorded to next receipt at the same station",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078",
+        "SF-079"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House. Each base-permit routing record marked Issued Comments counts once.",
+      "start_event": "Base routing finish_date with result Issued Comments",
+      "end_event": "Next later recorded arrival date at the same review station",
+      "denominator_n": 9936,
+      "valid_n": 9107,
+      "excluded_n": 829,
+      "exclusions": {
+        "ambiguous_same_day_station_order": 110,
+        "missing_end": 597,
+        "negative_recorded_interval": 122
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 14.0,
+        "median": 34.0,
+        "p75": 71.0,
+        "p90": 135.0,
+        "max": 801.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2023-04-17",
+        "valid_start_max": "2026-12-02",
+        "valid_end_max": "2026-12-08",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "Includes applicant revision time, waiting and City routing. Multiple arrivals on the original date prevent ordering."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "comment records",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+        "SF-079": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a"
+      }
+    },
+    {
+      "id": "all-in-house-recheck-arrival-to-finish",
+      "name": "Revised plans received for recheck to recorded recheck finish",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House. Each base-permit review record classified as Recheck counts once.",
+      "start_event": "Recheck record arrive_date",
+      "end_event": "Same base-permit Recheck record finish_date",
+      "denominator_n": 18738,
+      "valid_n": 18651,
+      "excluded_n": 87,
+      "exclusions": {
+        "missing_end": 67,
+        "negative_recorded_interval": 20
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 3.0,
+        "p75": 8.0,
+        "p90": 15.0,
+        "max": 1017.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2019-09-18",
+        "valid_start_max": "2026-12-08",
+        "valid_end_max": "2026-12-08",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "recheck records",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-last-review-to-issued",
+      "name": "Last recorded review finish to base permit issuance",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078",
+        "SF-079"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House.",
+      "start_event": "Latest substantive base-permit routing finish_date",
+      "end_event": "Building Permits issued_date",
+      "denominator_n": 2307,
+      "valid_n": 1910,
+      "excluded_n": 397,
+      "exclusions": {
+        "missing_both_dates": 11,
+        "missing_end": 383,
+        "missing_start": 1,
+        "negative_recorded_interval": 2
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 6.0,
+        "median": 13.0,
+        "p75": 30.0,
+        "p90": 82.0,
+        "max": 512.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-01-17",
+        "valid_start_max": "2026-11-18",
+        "valid_end_max": "2026-12-07",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "Every included routing review record requires a finish date. The last finish may precede other issuance requirements."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277",
+        "SF-079": "96b3fb8888019c552a5a0d26ac55b22f4b666c89584c5cd1cb281574a29c559a"
+      }
+    },
+    {
+      "id": "all-in-house-issued-to-recorded-completion",
+      "name": "Permit issuance to recorded completion of work",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House. Only filings with a recorded issuance date enter this interval. Completion requires a separate date.",
+      "start_event": "Building Permits issued_date",
+      "end_event": "Building Permits completed_date",
+      "denominator_n": 1913,
+      "valid_n": 870,
+      "excluded_n": 1043,
+      "exclusions": {
+        "missing_end": 1043
+      },
+      "distribution": {
+        "min": 1.0,
+        "p25": 97.0,
+        "median": 183.0,
+        "p75": 313.0,
+        "p90": 464.4000000000001,
+        "max": 1190.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2020-01-23",
+        "valid_start_max": "2026-07-22",
+        "valid_end_max": "2026-12-04",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-site-flagged-filed-to-issued",
+      "name": "Site permit filing to base permit issuance",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House. Includes every filing explicitly flagged as a Site permit.",
+      "start_event": "Building Permits filed_date",
+      "end_event": "Building Permits issued_date",
+      "denominator_n": 103,
+      "valid_n": 71,
+      "excluded_n": 32,
+      "exclusions": {
+        "missing_end": 32
+      },
+      "distribution": {
+        "min": 5.0,
+        "p25": 113.0,
+        "median": 182.0,
+        "p75": 288.0,
+        "p90": 440.0,
+        "max": 671.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-01-03",
+        "valid_start_max": "2025-12-30",
+        "valid_end_max": "2026-12-07",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    },
+    {
+      "id": "all-in-house-site-base-issued-to-first-construction-document",
+      "name": "Site permit issuance to first construction addendum issuance",
+      "source_ids": [
+        "SF-076",
+        "SF-077",
+        "SF-078"
+      ],
+      "sample": "All identifiable in-house building permit applications filed in San Francisco in 2024–25, including every permit type and status. A filing qualifies if its permit number appears in the review data or the issuance data classify it as In-House. Includes every filing explicitly flagged as a Site permit.",
+      "start_event": "Building Permits issued_date",
+      "end_event": "Building Permits first_construction_document_date",
+      "denominator_n": 103,
+      "valid_n": 41,
+      "excluded_n": 62,
+      "exclusions": {
+        "missing_both_dates": 32,
+        "missing_end": 30
+      },
+      "distribution": {
+        "min": 0.0,
+        "p25": 106.0,
+        "median": 191.0,
+        "p75": 263.0,
+        "p90": 443.0,
+        "max": 683.0
+      },
+      "unit": "elapsed calendar days (date boundaries)",
+      "observation_period": {
+        "valid_start_min": "2024-03-21",
+        "valid_start_max": "2026-05-20",
+        "valid_end_max": "2026-11-16",
+        "snapshot_date": "2026-12-09"
+      },
+      "dimensions": {},
+      "limits": [
+        "Elapsed recorded time, not staff working time, applicant effort, avoidable delay or a causal estimate.",
+        "Calendar-date boundaries are used consistently across mixed timestamp precision; same-day intervals are zero days, not zero effort.",
+        "Different stage samples and overlapping windows must not be added together or used to rank departmental effectiveness.",
+        "No arbitrary upper-duration trim is applied; unusually old post-2000 dates can remain and require source-record validation.",
+        "The end date identifies the addendum designated as the first construction document. Physical construction start is unobserved."
+      ],
+      "calculation_reference": "sf_population_graph:population_graph_intervals; sf-service-timings/1.0.0:_duration,_interval; quantiles use linear interpolation at (n-1)*p",
+      "observation_unit": "permits",
+      "population_filed_n": 2307,
+      "population_issued_n": 1913,
+      "population_without_issuance_n": 394,
+      "source_sha256": {
+        "SF-076": "ac009ae2e5c979e6ab74ebf54b098e8e5c33a2a4ddef43759f243405ec1b9706",
+        "SF-077": "6778a5458ad756ee9ccabbccc827048ba53fa8cc83ec6d65545b9205ba3093f9",
+        "SF-078": "5b74bd8f5bf141db412ea3c1e3c2e5c4310d07a106526cd5807f2766938cc277"
+      }
+    }
+  ],
+  "quality_summary": {
+    "snapshot_date": "2026-12-09",
+    "filing_register_permit_numbers": 47481,
+    "permit_numbers_without_issue_date": 2462,
+    "route_evidence_rule": "Any published plan-review row or In-House issuance label is in-house evidence. OTC requires a published OTC issuance label. These checks allow any addendum. Both indicators are reported separately.",
+    "routes": [
+      {
+        "route": "Over the counter",
+        "permits": 43106,
+        "valid_issuance_dates": 43103,
+        "filing_to_issue_median_days": 0.0
+      },
+      {
+        "route": "In-house review",
+        "permits": 2307,
+        "valid_issuance_dates": 1912,
+        "filing_to_issue_median_days": 128.0
+      },
+      {
+        "route": "Both route indicators",
+        "permits": 0,
+        "valid_issuance_dates": 0,
+        "filing_to_issue_median_days": null
+      },
+      {
+        "route": "Route unconfirmed",
+        "permits": 2068,
+        "valid_issuance_dates": 0,
+        "filing_to_issue_median_days": null
+      }
+    ],
+    "dataset_scopes": [
+      {
+        "source_id": "SF-076",
+        "rows": 51236,
+        "scope": "All register rows filed from 1 January 2024 through 31 December 2025. A permit can have more than one address row."
+      },
+      {
+        "source_id": "SF-077",
+        "rows": 45828,
+        "scope": "All issuance-metric rows whose own filing date was in 2024 or 2025. A numbered addendum can have its own filing date."
+      },
+      {
+        "source_id": "SF-078",
+        "rows": 42578,
+        "scope": "All published review rows with a 2024 or 2025 filing date or a permit number beginning with either year. Includes reviews outside the filing-register cohort."
+      },
+      {
+        "source_id": "SF-079",
+        "rows": 47080,
+        "scope": "Every routing row returned for the identified in-house permits, including numbered addenda. Other filed permits were outside this extraction query."
+      },
+      {
+        "source_id": "SF-080",
+        "rows": 7110,
+        "scope": "Entire published extract across all available dates. The submission identifier does not provide a verified link to the building register."
+      },
+      {
+        "source_id": "SF-081",
+        "rows": 67954,
+        "scope": "Entire published extract across all available dates. A Planning project can have several stage records. There is no verified link to the filing register."
+      },
+      {
+        "source_id": "SF-082",
+        "rows": 15881,
+        "scope": "Entire published platform extract, including permit types and special-event intake records. These records describe a separate population from the 2024–25 register."
+      }
+    ]
+  },
+  "limitations": [
+    "The seven frozen extracts have different acquisition periods, record units and coverage.",
+    "Station histories were acquired only for the identifiable in-house permits.",
+    "For an unissued, withdrawn or cancelled permit, time since filing can extend beyond the last administrative action.",
+    "Measured durations span recorded calendar dates. Missing dates remain visible in the eligible population."
+  ]
+}
