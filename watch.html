@@ -623,7 +623,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <main class="frame film-page">
 <header class="film-head"><a class="film-brand" href="./index.html">UnBureau<span>Towards Zero Bureaucracy</span></a><a href="./index.html">Back to the pilot</a></header>
 <div class="film-title"><p class="kicker">UnBureau in practice   /   San Francisco County building permits</p><h1>Which steps can a government simplify?</h1></div>
-<video aria-label="UnBureau demonstration with narration and captions. The San Francisco building permit pilot starts at 30 seconds." class="film-player" controls="" id="film" playsinline="" poster="./film-poster.jpg" preload="none">
+<video aria-label="UnBureau demonstration with narration and captions. The San Francisco building permit pilot starts at 30 seconds." class="film-player" controls="" id="film" playsinline="" poster="./film-poster.jpg" preload="metadata">
 <source src="./UnBureau-demo.mp4" type="video/mp4"/>
 <a href="./UnBureau-demo.mp4">Watch the MP4</a>
 </video>
@@ -634,42 +634,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </main>
 <script>
 const player = document.getElementById("film");
+// GitHub Pages supports byte ranges. Let the browser request only the part it needs.
 let chapterRequest = 0;
-// The static host can serve a whole MP4 without byte-range requests. A local
-// object URL gives the browser a seekable source for both the timeline and chapters.
-const playable = (async () => {
-  try {
-    const response = await fetch(player.querySelector("source").src);
-    if (!response.ok) return;
-    const file = await response.blob();
-    const previousTime = player.currentTime;
-    const resume = !player.paused;
-    const ready = new Promise(resolve => {
-      player.addEventListener("loadedmetadata", resolve, {once:true});
-      player.addEventListener("error", resolve, {once:true});
-    });
-    player.preload = "metadata";
-    player.src = URL.createObjectURL(file.type.startsWith("video/") ? file : file.slice(0, file.size, "video/mp4"));
-    await ready;
-    if (previousTime > 0) player.currentTime = previousTime;
-    if (resume) await player.play();
-  } catch {
-    // Native controls and the direct MP4 remain available if the fetch fails.
-  }
-})();
-for (const chapter of document.querySelectorAll("[data-time]")) {
-  chapter.addEventListener("click", async () => {
+for (const button of document.querySelectorAll("[data-time]")) {
+  button.addEventListener("click", () => {
     const request = ++chapterRequest;
-    await playable;
-    if (request !== chapterRequest) return;
-    const start = Number(chapter.dataset.time);
-    if (player.readyState === 0) {
-      player.addEventListener("loadedmetadata", () => { if (request === chapterRequest) player.currentTime = start; }, {once:true});
-    } else player.currentTime = start;
-    try { await player.play(); } catch { player.focus(); }
+    const start = Number(button.dataset.time);
+    const seek = () => {
+      if (request === chapterRequest) player.currentTime = start;
+    };
+    if (player.readyState >= 1) seek();
+    else player.addEventListener("loadedmetadata", seek, {once:true});
+    player.play().catch(() => {
+      if (request === chapterRequest) player.focus();
+    });
   });
 }
-
 const chapterButtons = Array.from(document.querySelectorAll('[data-time]'));
 function showChapter() {
   const now = player.currentTime + 0.006;
